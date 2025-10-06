@@ -79,7 +79,7 @@ This guide defines consistent **lighting, framing, styling, and color** across e
 ### Module 01 — Exterior Building + Arrival Scene [Go to Scene (#Exterior-Building)]
 Mid-century Palm Springs architecture under golden light; teak, breeze-blocks, and white stucco. Warm tone, clean geometry, palms and agave landscaping.
 
-### Module 02 — Lobby + Front Desk [Go to Scene (#Lobby-Front-Desk)]
+### Module 02 — Lobby + Front Desk [Go to Scene (#Lobby---Front-Desk)]
 Symmetrical teak reception, terrazzo floor, brass pendant lights, desert plants, retro sophistication.
 
 ### Module 03 — Guestroom Interiors [Go to Scene (#Guestroom-Interior)]
