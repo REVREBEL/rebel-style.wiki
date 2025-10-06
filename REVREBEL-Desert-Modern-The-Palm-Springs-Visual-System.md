@@ -74,30 +74,30 @@ This guide defines consistent **lighting, framing, styling, and color** across e
 
 ---
 
-## II. Location Modules
+## II. Location Scenes
 
-### Module 01 — Exterior Building / Arrival Scene
+### Module 01 — Exterior Building + Arrival Scene [Go to Scene (#Exterior-Building)]
 Mid-century Palm Springs architecture under golden light; teak, breeze-blocks, and white stucco. Warm tone, clean geometry, palms and agave landscaping.
 
-### Module 02 — Lobby / Front Desk Scene
+### Module 02 — Lobby + Front Desk [Go to Scene (#Lobby-Front-Desk)]
 Symmetrical teak reception, terrazzo floor, brass pendant lights, desert plants, retro sophistication.
 
-### Module 03 — Guestroom Interior / Desert-Modern Suite
+### Module 03 — Guestroom Interiors [Go to Scene (#Guestroom-Interior)]
 Teak furniture, crisp linens, warm desert light; Coral, Palm Green, and Sand hues. Multiple perspective options (entrance, reverse, detail).
 
-### Module 04 — Outdoor Pool & Cabanas
+### Module 04 — Outdoor Pool & Cabanas [Go to Scene (#Outdoor-Pool-Cabanas)]
 White stucco cabanas, turquoise pool, Desert Sand deck, Coral umbrellas. Leisure, warmth, and golden light.
 
-### Module 05 — Outdoor Bar / “BE AMAZING” Sign
+### Module 05 — Outdoor Bar [Go to Scene (#Outdoor-Bar)]
 Teak bar façade under glowing marquee; dusk ambiance, warm/cool color interplay. Use FLUX for glow and Ideogram for lifestyle.
 
-### Module 06 — Outdoor Restaurant / Courtyard Dining
+### Module 06 — Outdoor Restaurant [Go to Scene (#Outdoor-Restaurant)]
 Open-air dining courtyard with teak tables and candlelight. Color harmony: turquoise glassware, Coral linens, Palm Green garnish.
 
-### Module 07 — Lifestyle & Road-Trip Elements
+### Module 07 — Lifestyle & Road-Trip Elements [Go to Scene (#Lifestyle-Road-Trip-Elements)]
 Retro VW van, Desert Sand driveway, palm backdrop. Movement mapping: entry, walk, pause, departure.
 
-### Module 08 — Breakfast in Bed / Flat-Lay Lifestyle
+### Module 08 — Breakfast in Bed / Flat-Lay Lifestyle [Go to Scene (#Breakfast-in-Bed)]
 Soft morning light, teak tray, Coral napkin, fruit and coffee. Includes reusable Surface Composition Grid.
 
 ---
