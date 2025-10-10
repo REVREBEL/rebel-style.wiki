@@ -34,7 +34,7 @@ The CSS is separated into focused modules (e.g., **buttons**, **forms**, **cards
 
 ## Modules sticked together from one entry
 
-Use **cascade layers** + **import** so you control order and specificity:
+It uses **cascade layers** + **import** to control order and specificity:
 
 ```css
 /* main.css */
