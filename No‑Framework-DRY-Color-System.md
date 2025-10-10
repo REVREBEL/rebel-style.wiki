@@ -87,6 +87,7 @@
 ```
 
 ---
+<br>
 
 ## 5) Plain‑HTML usage examples
 
