@@ -1,6 +1,6 @@
 # No‑Framework DRY Color System
 
-**Works great with plain HTML.** No components/bundlers required—just classes and CSS variables. Paste this into a `<style>` tag or a standalone CSS file and link it from your page (like your Audit Scaffold).
+**Works great with plain HTML.** No components/bundlers required—just classes and CSS variables. Paste this into a `<style>` tag or a standalone CSS file and link it from a page.
 
 ---
 <br>
